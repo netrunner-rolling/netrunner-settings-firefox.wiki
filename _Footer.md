@@ -1,0 +1,1 @@
+[forum link](https://forums.netrunner.com/showthread.php?tid=24658)
